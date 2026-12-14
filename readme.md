@@ -73,8 +73,6 @@ I’m driven by solving complex engineering problems, continuously refining my c
 2. LakLak - Delivery - [Here](https://apps.apple.com/us/app/laklak-delivery-app/id6737203177)
 3. LakLak - Seller - [Here](https://apps.apple.com/us/app/laklak-seller-app/id6737203641)
 4. WebMarket - [Here](https://apps.apple.com/us/app/%D0%B2%D0%B5%D0%B1%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D1%88%D0%BE%D0%BF%D0%B8%D0%BD%D0%B3/id6753614670)
-5. WebMarket Seller - [Here](https://apps.apple.com/us/app/webmarket-seller/id6761614889)
-6. WebMarket Delivery - [Here](https://apps.apple.com/us/app/webmarket-delivery-man/id6761613535)
 
 
 
